@@ -1,16 +1,13 @@
-## Hi there 👋
+# Borja Llobregat · Product Engineer
 
-<!--
-**bllobregat/bllobregat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and build **custom digital products** around the way people actually work.
 
-Here are some ideas to get you started:
+At **SEAT:CODE**, I work on car configurators. Imagine switching models after you’ve picked your wheels and interior. What can you keep? How much does the price change? My job is to make those answers clear before you decide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I bring the same approach to **web apps, internal tools and automation**. If your team spends every Friday copying numbers between spreadsheets, I’d start by asking who reads the report and what decision they make with it. Sometimes the most useful product is a simple alert when a number needs attention.
+
+I build a working prototype, test it with the people who’ll use it and keep improving it after launch.
+
+**Tools I use** · TypeScript, React, GraphQL and Playwright
+
+[Let’s talk on LinkedIn →](https://www.linkedin.com/in/borjallobregat/)
